@@ -10,6 +10,17 @@ export type Section = {
 };
 
 export const sections: Section[] = [
+   {
+    key: "admin",
+    icon: <FaUser />,
+    title: "admin",
+    items: [
+
+      { label: "dashboard", to: "/admin/dashboard" },
+
+
+    ],
+  },
   {
     key: "usuario",
     icon: <FaUser />,
@@ -18,6 +29,10 @@ export const sections: Section[] = [
       { label: "Bitácora", to: "/admin/bitacora" },
       { label: "Lista de Usuarios", to: "/admin/listausuario" },
       { label: "Registrar Empleado", to: "/admin/registrar-empleado" },
+      { label: "dashboard", to: "/admin/dashboard" },
+
+      { label: "Registrar empleados", to: "/admin/registrar-empleado" },
+
     ],
   },
   {
@@ -33,6 +48,9 @@ export const sections: Section[] = [
 
       { label: "Listar Proveedores", to: "/admin/listarproveedores" },
       { label: "Listar Ordenes", to: "/admin/ordenesAdmin" },
+            { label: "Descuento", to: "/admin/descuento" },
+
+
 
     ],
   },
@@ -42,7 +60,9 @@ export const sections: Section[] = [
     title: "Caracteristicas",
     items: [
       { label: "Backup", to: "/admin/backup" },
-     { label: "Reportes", to: "/admin/reportes" },
+     { label: "Privilegio", to: "/admin/privilegio" },
+          { label: "Reportes", to: "/admin/reporte" },
+
 
     ],
   }, 
